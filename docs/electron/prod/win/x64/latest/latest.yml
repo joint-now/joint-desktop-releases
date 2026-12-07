@@ -1,8 +1,8 @@
-version: 1.0.6
+version: 1.0.7
 files:
-  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.6/Joint-1.0.6-x64.exe
-    sha512: gQ0vO1SJYo8IGaIxIAW9R3Mr0BbhkuawmlLKzujSoDuCxX4Tpxhs3E+CmROpFpP/2BzF29zmWf0nXLYT+G5X/w==
-    size: 100886288
-path: Joint-1.0.6-x64.exe
-sha512: gQ0vO1SJYo8IGaIxIAW9R3Mr0BbhkuawmlLKzujSoDuCxX4Tpxhs3E+CmROpFpP/2BzF29zmWf0nXLYT+G5X/w==
-releaseDate: '2026-11-25T04:02:52.516Z'
+  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-x64.exe
+    sha512: /1RRB/VbxjThGqLlHn8XGD8ySlMV/KQ0ZQKgdWo4MlwI3CN2O99IuKFUMSv8t0LSLkk6FhNdPW5AhjI+HTdbbA==
+    size: 123264272
+path: Joint-1.0.7-x64.exe
+sha512: /1RRB/VbxjThGqLlHn8XGD8ySlMV/KQ0ZQKgdWo4MlwI3CN2O99IuKFUMSv8t0LSLkk6FhNdPW5AhjI+HTdbbA==
+releaseDate: '2026-12-07T12:32:14.197Z'

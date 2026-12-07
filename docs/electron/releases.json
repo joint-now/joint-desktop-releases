@@ -2,29 +2,29 @@
   "schemaVersion": 1,
   "environments": {
     "prod": {
-      "version": "1.0.6",
-      "publishedAt": "2026-11-25T04:09:43Z",
-      "sourceCommit": "faf1a5c5af65e3ba56bf4e60bbe456b74ed860be",
-      "releaseUrl": "https://github.com/joint-now/joint-desktop-releases/releases/tag/v1.0.6",
+      "version": "1.0.7",
+      "publishedAt": "2026-12-07T12:39:00Z",
+      "sourceCommit": "5c23858bddae164a172d11c3b6fa350f05e32ff4",
+      "releaseUrl": "https://github.com/joint-now/joint-desktop-releases/releases/tag/v1.0.7",
       "downloads": {
         "macos": {
           "arm64": {
-            "name": "Joint-1.0.6-arm64.dmg",
-            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.6/Joint-1.0.6-arm64.dmg"
+            "name": "Joint-1.0.7-arm64.dmg",
+            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-arm64.dmg"
           },
           "x64": {
-            "name": "Joint-1.0.6-x64.dmg",
-            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.6/Joint-1.0.6-x64.dmg"
+            "name": "Joint-1.0.7-x64.dmg",
+            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-x64.dmg"
           }
         },
         "windows": {
           "x64": {
-            "name": "Joint-1.0.6-x64.exe",
-            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.6/Joint-1.0.6-x64.exe"
+            "name": "Joint-1.0.7-x64.exe",
+            "url": "https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-x64.exe"
           }
         }
       }
     }
   },
-  "updatedAt": "2026-11-25T04:09:43Z"
+  "updatedAt": "2026-12-07T12:39:00Z"
 }
