@@ -1,12 +1,12 @@
-version: 1.0.7
+version: 1.0.8
 files:
-  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-x64.zip
-    sha512: 1dkj7vlrRccfluvoOnjeixZn/jG/RaVGAWuXBFsRenbnG8pbad+szeKgu9tZWXReAveIvD71BeBMQISusoji7w==
-    size: 125614192
-  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.7/Joint-1.0.7-x64.dmg
-    sha512: J6V37dbq75lyIwwYZ3pOqq/V9jVjChNjHdyGaAl0+4EB2QTpLLkINlOjwpnQBUzSpGD4hS44kNo7fzP/7wVloQ==
-    size: 129771312
-path: Joint-1.0.7-x64.zip
-sha512: 1dkj7vlrRccfluvoOnjeixZn/jG/RaVGAWuXBFsRenbnG8pbad+szeKgu9tZWXReAveIvD71BeBMQISusoji7w==
-releaseDate: '2026-12-07T12:36:26.500Z'
+  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.8/Joint-1.0.8-x64.zip
+    sha512: mc0Dq9rmDBz6s64QtPAgcD4oGTqLdAaSAomd4tR/dY5qtVxKnJNA0pzfJWfcl2wjyajLf7kGPwtz/dzJJRFUEA==
+    size: 125618740
+  - url: https://github.com/joint-now/joint-desktop-releases/releases/download/v1.0.8/Joint-1.0.8-x64.dmg
+    sha512: iUgzFG/4bl+RlqjqMrmMpWG+nSOK22dO/mS9r5vGUGl6L5yMGhr0Sri7RaN/KpGTWNvvYgupz8cBttl7fiwdHA==
+    size: 129768843
+path: Joint-1.0.8-x64.zip
+sha512: mc0Dq9rmDBz6s64QtPAgcD4oGTqLdAaSAomd4tR/dY5qtVxKnJNA0pzfJWfcl2wjyajLf7kGPwtz/dzJJRFUEA==
+releaseDate: '2026-12-15T04:26:21.079Z'
 minimumSystemVersion: 22.0.0
